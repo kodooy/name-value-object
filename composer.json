@@ -1,0 +1,53 @@
+{
+    "name": "kodooy/name-value-object",
+    "description": "A Laravel package for handling name value objects and database casting",
+    "type": "library",
+    "keywords": [
+        "laravel",
+        "value-object",
+        "cast",
+        "name"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "pl78",
+            "email": "manager@kodooy.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^10.0|^11.0|^12.0",
+        "illuminate/database": "^10.0|^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
+        "pestphp/pest": "^2.0|^3.0|^4.0",
+        "pestphp/pest-plugin-laravel": "^2.0|^3.0|^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Kodooy\\NameValueObject\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Kodooy\\NameValueObject\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Kodooy\\NameValueObject\\NameValueObjectServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}
